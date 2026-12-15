@@ -32,7 +32,7 @@ let package = Package(
         .library(name: "SwiftMutants", targets: ["SwiftMutants"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/swiftlang/swift-subprocess.git", from: "1.0.2"),
+        .package(url: "https://github.com/swiftlang/swift-subprocess.git", from: "1.0.3"),
         .package(url: "https://github.com/swiftlang/swift-syntax.git", "603.0.2"..<"605.0.0"),
         .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.8.2"),
     ],
