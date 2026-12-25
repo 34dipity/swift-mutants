@@ -6,7 +6,7 @@ Discover and measure Swift source mutations through a library or CLI.
 
 ```sh
 # Requires macOS 15 or later and Swift 6.3 or later.
-git clone https://github.com/P4suta/swift-mutants.git
+git clone https://github.com/34dipity/swift-mutants.git
 cd swift-mutants
 swift build -c release
 ```

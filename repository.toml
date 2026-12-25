@@ -5,7 +5,7 @@ name = "swift-mutants"
 summary = "Discover and measure Swift source mutations through a library or CLI"
 install = """
 # Requires macOS 15 or later and Swift 6.3 or later.
-git clone https://github.com/P4suta/swift-mutants.git
+git clone https://github.com/34dipity/swift-mutants.git
 cd swift-mutants
 swift build -c release
 """
@@ -21,4 +21,4 @@ apache_sha256 = "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615f
 
 [[consent]]
 contributor = "Yasunobu"
-evidence = "https://github.com/P4suta/swift-mutants/commit/2f812dc74b88f1242a85332c636d218167a78be8"
+evidence = "https://github.com/34dipity/swift-mutants/commit/2f812dc74b88f1242a85332c636d218167a78be8"
